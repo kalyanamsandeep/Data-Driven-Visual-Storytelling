@@ -1,0 +1,15 @@
+test,result,detail
+12 months present,PASS,12 months
+No duplicate org-month rows,PASS,
+No missing values in counts,PASS,
+No negative counts,PASS,
+Over-4hr never exceeds attendances,PASS,
+4-hr % within 0-100,PASS,
+Provider sum reconciles to official TOTAL (<0.5%),PASS,max relative diff 0.0000%
+Rate recomputed from sums (86.0%),PASS,got 86.0
+Counts summed correctly,PASS,
+Filter: region and month range,PASS,"78 rows, 3 months"
+Filter: empty selection returns all rows,PASS,
+Dashboard refresh < 1 second (95th pct),PASS,119 ms
+Key chart colours meet 3:1 contrast,PASS,
+KPI text colour meets 4.5:1 (AA text),PASS,5.19:1
